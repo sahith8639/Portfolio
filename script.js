@@ -3,7 +3,7 @@
 
 /* =========================================================
    PASUPULA SAHITH SAI
-   PORTFOLIO JAVASCRIPT
+   PORTFOLIO JAVASCRIPT V2
    ========================================================= */
 
 
@@ -18,17 +18,51 @@ const navigation =
     document.getElementById("primaryNavigation");
 
 
-if (menuToggle && navigation) {
+function closeMobileMenu() {
+
+    if (
+        !navigation ||
+        !menuToggle
+    ) {
+        return;
+    }
 
 
-    /* Open / close menu */
+    navigation.classList.remove(
+        "open"
+    );
+
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        "false"
+    );
+
+
+    menuToggle.setAttribute(
+        "aria-label",
+        "Open navigation menu"
+    );
+
+}
+
+
+if (
+    menuToggle &&
+    navigation
+) {
+
+
+    /* OPEN / CLOSE MENU */
 
     menuToggle.addEventListener(
         "click",
         () => {
 
             const isOpen =
-                navigation.classList.toggle("open");
+                navigation.classList.toggle(
+                    "open"
+                );
 
 
             menuToggle.setAttribute(
@@ -48,43 +82,23 @@ if (menuToggle && navigation) {
     );
 
 
-    /* Close menu after navigation */
+    /* CLOSE MENU AFTER CLICKING LINK */
 
-    const navigationLinks =
-        navigation.querySelectorAll("a");
+    navigation
+        .querySelectorAll("a")
+        .forEach(
+            (link) => {
 
+                link.addEventListener(
+                    "click",
+                    closeMobileMenu
+                );
 
-    navigationLinks.forEach(
-        (link) => {
-
-            link.addEventListener(
-                "click",
-                () => {
-
-                    navigation.classList.remove(
-                        "open"
-                    );
+            }
+        );
 
 
-                    menuToggle.setAttribute(
-                        "aria-expanded",
-                        "false"
-                    );
-
-
-                    menuToggle.setAttribute(
-                        "aria-label",
-                        "Open navigation menu"
-                    );
-
-                }
-            );
-
-        }
-    );
-
-
-    /* Escape key */
+    /* ESCAPE KEY */
 
     document.addEventListener(
         "keydown",
@@ -92,25 +106,12 @@ if (menuToggle && navigation) {
 
             if (
                 event.key === "Escape" &&
-                navigation.classList.contains("open")
+                navigation.classList.contains(
+                    "open"
+                )
             ) {
 
-                navigation.classList.remove(
-                    "open"
-                );
-
-
-                menuToggle.setAttribute(
-                    "aria-expanded",
-                    "false"
-                );
-
-
-                menuToggle.setAttribute(
-                    "aria-label",
-                    "Open navigation menu"
-                );
-
+                closeMobileMenu();
 
                 menuToggle.focus();
 
@@ -128,7 +129,9 @@ if (menuToggle && navigation) {
    ========================================================= */
 
 const revealElements =
-    document.querySelectorAll(".reveal");
+    document.querySelectorAll(
+        ".reveal"
+    );
 
 
 const prefersReducedMotion =
@@ -145,7 +148,10 @@ if (
 
     const revealObserver =
         new IntersectionObserver(
-            (entries, observer) => {
+            (
+                entries,
+                observer
+            ) => {
 
                 entries.forEach(
                     (entry) => {
@@ -170,10 +176,13 @@ if (
 
             },
             {
-                threshold: 0.12,
+
+                threshold:
+                    0.12,
 
                 rootMargin:
                     "0px 0px -40px 0px"
+
             }
         );
 
@@ -189,10 +198,9 @@ if (
     );
 
 
-} else {
+}
+else {
 
-
-    /* Show immediately if reduced motion is preferred */
 
     revealElements.forEach(
         (element) => {
@@ -209,11 +217,13 @@ if (
 
 
 /* =========================================================
-   AUTOMATIC COPYRIGHT YEAR
+   COPYRIGHT YEAR
    ========================================================= */
 
 const currentYear =
-    document.getElementById("currentYear");
+    document.getElementById(
+        "currentYear"
+    );
 
 
 if (currentYear) {
@@ -226,7 +236,7 @@ if (currentYear) {
 
 
 /* =========================================================
-   CLOSE MOBILE MENU WHEN RESIZING
+   CLOSE MOBILE MENU ON RESIZE
    ========================================================= */
 
 window.addEventListener(
@@ -234,28 +244,222 @@ window.addEventListener(
     () => {
 
         if (
-            window.innerWidth > 700 &&
-            navigation &&
-            menuToggle
+            window.innerWidth > 700
         ) {
 
-            navigation.classList.remove(
-                "open"
-            );
-
-
-            menuToggle.setAttribute(
-                "aria-expanded",
-                "false"
-            );
-
-
-            menuToggle.setAttribute(
-                "aria-label",
-                "Open navigation menu"
-            );
+            closeMobileMenu();
 
         }
 
     }
 );
+
+
+
+/* =========================================================
+   DARK / LIGHT MODE
+   ========================================================= */
+
+const themeToggle =
+    document.getElementById(
+        "themeToggle"
+    );
+
+
+const themeIcon =
+    themeToggle?.querySelector(
+        ".theme-icon"
+    );
+
+
+const savedTheme =
+    localStorage.getItem(
+        "portfolio-theme"
+    );
+
+
+function setTheme(theme) {
+
+
+    const isDark =
+        theme === "dark";
+
+
+    document.documentElement.classList.toggle(
+        "dark",
+        isDark
+    );
+
+
+    if (themeToggle) {
+
+        themeToggle.setAttribute(
+            "aria-pressed",
+            String(isDark)
+        );
+
+
+        themeToggle.setAttribute(
+            "aria-label",
+            isDark
+                ? "Switch to light mode"
+                : "Switch to dark mode"
+        );
+
+    }
+
+
+    if (themeIcon) {
+
+        themeIcon.textContent =
+            isDark
+                ? "☀"
+                : "◐";
+
+    }
+
+}
+
+
+/* LOAD SAVED THEME */
+
+if (
+    savedTheme === "dark"
+) {
+
+    setTheme("dark");
+
+}
+else {
+
+    setTheme("light");
+
+}
+
+
+/* CHANGE THEME */
+
+if (themeToggle) {
+
+    themeToggle.addEventListener(
+        "click",
+        () => {
+
+            const isDark =
+                document.documentElement
+                    .classList
+                    .contains("dark");
+
+
+            const nextTheme =
+                isDark
+                    ? "light"
+                    : "dark";
+
+
+            setTheme(
+                nextTheme
+            );
+
+
+            localStorage.setItem(
+                "portfolio-theme",
+                nextTheme
+            );
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   ACTIVE NAVIGATION
+   ========================================================= */
+
+const sections =
+    document.querySelectorAll(
+        "main section[id]"
+    );
+
+
+const navLinks =
+    document.querySelectorAll(
+        '.navigation a[href^="#"]'
+    );
+
+
+if (
+    "IntersectionObserver" in window
+) {
+
+
+    const sectionObserver =
+        new IntersectionObserver(
+            (entries) => {
+
+                entries.forEach(
+                    (entry) => {
+
+                        if (
+                            !entry.isIntersecting
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        navLinks.forEach(
+                            (link) => {
+
+                                link.classList.remove(
+                                    "active"
+                                );
+
+                            }
+                        );
+
+
+                        const activeLink =
+                            document.querySelector(
+                                `.navigation a[href="#${entry.target.id}"]`
+                            );
+
+
+                        if (activeLink) {
+
+                            activeLink.classList.add(
+                                "active"
+                            );
+
+                        }
+
+                    }
+                );
+
+            },
+            {
+
+                rootMargin:
+                    "-35% 0px -55% 0px",
+
+                threshold:
+                    0
+
+            }
+        );
+
+
+    sections.forEach(
+        (section) => {
+
+            sectionObserver.observe(
+                section
+            );
+
+        }
+    );
+
+}

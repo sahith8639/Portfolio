@@ -12,7 +12,7 @@
 
     <meta
         name="description"
-        content="Portfolio of Pasupula Sahith Sai - AIML Engineer and Java Developer."
+        content="Portfolio of Pasupula Sahith Sai — AIML Engineer and Java Developer."
     >
 
     <meta
@@ -30,9 +30,14 @@
     </title>
 
 
-    <!-- Google Fonts -->
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
 
     <link
         rel="preconnect"
@@ -46,9 +51,14 @@
     >
 
 
-    <!-- CSS -->
+    <!-- =====================================================
+         CSS
+    ====================================================== -->
 
-    <link rel="stylesheet" href="style.css">
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
 
 </head>
 
@@ -64,6 +74,9 @@
 
         <div class="container nav-container">
 
+
+            <!-- LOGO -->
+
             <a
                 href="#home"
                 class="logo"
@@ -73,7 +86,8 @@
             </a>
 
 
-            <!-- Mobile Menu -->
+
+            <!-- MOBILE MENU BUTTON -->
 
             <button
                 class="menu-toggle"
@@ -91,7 +105,8 @@
             </button>
 
 
-            <!-- Navigation -->
+
+            <!-- NAVIGATION -->
 
             <nav
                 class="navigation"
@@ -101,6 +116,10 @@
 
                 <a href="#home">
                     Home
+                </a>
+
+                <a href="#about">
+                    About
                 </a>
 
                 <a href="#education">
@@ -123,7 +142,44 @@
                     Contact
                 </a>
 
+
+                <!-- RESUME -->
+
+                <a
+                    href="assets/resume.pdf"
+                    class="nav-resume"
+                    download
+                >
+                    Resume
+                </a>
+
             </nav>
+
+
+
+            <!-- DARK MODE -->
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Switch to dark mode"
+                aria-pressed="false"
+            >
+
+                <span
+                    class="theme-icon"
+                    aria-hidden="true"
+                >
+                    ◐
+                </span>
+
+                <span class="theme-text">
+                    Theme
+                </span>
+
+            </button>
+
 
         </div>
 
@@ -146,83 +202,90 @@
             <div class="container hero-grid">
 
 
-                <!-- LEFT SIDE -->
+                <!-- HERO CONTENT -->
 
                 <div class="hero-content reveal">
 
+
                     <p class="eyebrow">
-                        AIML ENGINEER &amp; JAVA DEVELOPER
+                        AIML ENGINEER · JAVA DEVELOPER
                     </p>
 
 
                     <h1>
-                        Hi, I'm
-                        <span>
-                            Pasupula Sahith Sai
-                        </span>.
+                        Pasupula Sahith Sai
                     </h1>
-
-
-                    <p class="hero-title">
-                        AIML Engineer &amp; Java Developer
-                    </p>
 
 
                     <p class="hero-description">
 
-                        I am an Artificial Intelligence and Machine Learning
-                        engineering student passionate about exploring AI/ML
-                        models and developing practical technology solutions.
-                        I am also focused on building strong skills in Java
-                        development and software engineering.
+                        I am an engineering AIML student passionate
+                        about Artificial Intelligence, Machine
+                        Learning, Java development, and building
+                        practical software solutions.
 
                     </p>
 
 
-                    <!-- Buttons -->
+                    <!-- HERO BUTTONS -->
 
                     <div class="hero-actions">
+
 
                         <a
                             href="#projects"
                             class="button button-primary"
                         >
+
                             View My Work
+
+                            <span>
+                                →
+                            </span>
+
                         </a>
 
-
-                        <a
-                            href="#contact"
-                            class="button button-secondary"
-                        >
-                            Contact Me
-                        </a>
-
-
-                        <!-- Resume -->
 
                         <a
                             href="assets/resume.pdf"
                             class="button button-secondary"
                             download
                         >
+
                             Download Resume
+
                         </a>
 
+
                     </div>
+
+
+                    <!-- HERO META -->
+
+                    <div class="hero-meta">
+
+                        <span>
+                            📍 Chennai, India
+                        </span>
+
+
+                        <span>
+                            ● Open to Internships
+                        </span>
+
+                    </div>
+
 
                 </div>
 
 
 
-                <!-- RIGHT SIDE -->
+                <!-- HERO IMAGE / SUMMARY -->
 
                 <div class="hero-side reveal">
 
 
-                    <!-- =================================================
-                         PROFILE PHOTO
-                    ================================================== -->
+                    <!-- PROFILE PHOTO -->
 
                     <div class="profile-photo-wrapper">
 
@@ -236,7 +299,7 @@
 
 
 
-                    <!-- Summary -->
+                    <!-- SUMMARY CARDS -->
 
                     <div class="hero-summary">
 
@@ -248,33 +311,35 @@
                             </span>
 
                             <strong>
-                                AIML Engineering &amp; Java Development
+                                AI/ML · Java · Software Engineering
                             </strong>
 
                         </div>
 
 
+
                         <div class="summary-card">
 
                             <span class="summary-label">
-                                LOCATION
+                                EDUCATION
                             </span>
 
                             <strong>
-                                Chennai, India
+                                B.Tech CSE — AIML · CGPA 8.81
                             </strong>
 
                         </div>
 
 
+
                         <div class="summary-card">
 
                             <span class="summary-label">
-                                OPEN TO
+                                SPECIALIZATION
                             </span>
 
                             <strong>
-                                Internships
+                                Artificial Intelligence & Machine Learning
                             </strong>
 
                         </div>
@@ -291,11 +356,153 @@
 
 
         <!-- =====================================================
-             EDUCATION
+             ABOUT
         ====================================================== -->
 
         <section
             class="section section-light"
+            id="about"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading reveal">
+
+
+                    <p class="eyebrow">
+                        ABOUT ME
+                    </p>
+
+
+                    <h2>
+                        Engineer in progress.
+                    </h2>
+
+
+                    <p>
+
+                        I enjoy learning how intelligent systems work
+                        and turning what I learn into practical
+                        software projects.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <div class="about-grid">
+
+
+                    <!-- ABOUT TEXT -->
+
+                    <div class="about-copy reveal">
+
+
+                        <p>
+
+                            I am pursuing a B.Tech in Computer Science
+                            with a specialization in Artificial
+                            Intelligence and Machine Learning at
+                            Saveetha University.
+
+                            My current technical interests include
+                            AI/ML, Java development, data structures,
+                            backend systems, and full-stack applications.
+
+                        </p>
+
+
+                        <p>
+
+                            I believe in learning by building.
+                            My portfolio represents the projects,
+                            competitions, and technical skills I am
+                            developing throughout my engineering journey.
+
+                        </p>
+
+
+                    </div>
+
+
+
+                    <!-- STATISTICS -->
+
+                    <div class="stats-grid reveal">
+
+
+                        <div class="stat-card">
+
+                            <strong>
+                                8.81
+                            </strong>
+
+                            <span>
+                                CGPA
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong>
+                                2028
+                            </strong>
+
+                            <span>
+                                Graduation
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong>
+                                8th
+                            </strong>
+
+                            <span>
+                                National Challenge Rank
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong>
+                                AIML
+                            </strong>
+
+                            <span>
+                                Specialization
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             EDUCATION
+        ====================================================== -->
+
+        <section
+            class="section"
             id="education"
         >
 
@@ -304,19 +511,24 @@
 
                 <div class="section-heading reveal">
 
+
                     <p class="eyebrow">
                         ACADEMIC BACKGROUND
                     </p>
+
 
                     <h2>
                         Education
                     </h2>
 
+
                     <p>
-                        My academic journey and the knowledge I have
-                        developed through formal education and technical
-                        learning.
+
+                        My academic journey and the technical
+                        foundation I am building.
+
                     </p>
+
 
                 </div>
 
@@ -325,22 +537,22 @@
                 <div class="education-list">
 
 
-                    <!-- B.TECH -->
+                    <!-- BTECH -->
 
                     <article class="education-card reveal">
 
 
                         <div class="education-date">
-
-                            <span>
-                                2024 – 2028
-                            </span>
-
+                            2024 – 2028
                         </div>
 
 
-
                         <div class="education-content">
+
+
+                            <span class="card-kicker">
+                                BACHELOR'S DEGREE
+                            </span>
 
 
                             <h3>
@@ -360,9 +572,10 @@
 
                             <p class="education-description">
 
-                                Currently pursuing a Bachelor of Technology
-                                in Computer Science with a specialization in
-                                Artificial Intelligence and Machine Learning.
+                                Currently pursuing a Bachelor of
+                                Technology in Computer Science with
+                                a specialization in Artificial
+                                Intelligence and Machine Learning.
 
                                 <strong>
                                     Current CGPA: 8.81
@@ -377,14 +590,16 @@
 
                                 <div>
 
+
                                     <h4>
                                         Relevant Coursework
                                     </h4>
 
+
                                     <ul>
 
                                         <li>
-                                            Data Structures &amp; Algorithms
+                                            Data Structures & Algorithms
                                         </li>
 
                                         <li>
@@ -405,36 +620,49 @@
 
                                     </ul>
 
+
                                 </div>
 
 
 
                                 <div>
 
+
                                     <h4>
-                                        Academic Highlights
+                                        Focus Areas
                                     </h4>
+
 
                                     <ul>
 
                                         <li>
-                                            Technical Project / Competition
+                                            AI/ML Engineering
                                         </li>
 
                                         <li>
-                                            Certification / Recognition
+                                            Java Development
                                         </li>
 
                                         <li>
-                                            Current CGPA: 8.81
+                                            Software Engineering
+                                        </li>
+
+                                        <li>
+                                            Problem Solving
+                                        </li>
+
+                                        <li>
+                                            Full-Stack Development
                                         </li>
 
                                     </ul>
+
 
                                 </div>
 
 
                             </div>
+
 
                         </div>
 
@@ -448,16 +676,16 @@
 
 
                         <div class="education-date">
-
-                            <span>
-                                2022 – 2024
-                            </span>
-
+                            2022 – 2024
                         </div>
 
 
-
                         <div class="education-content">
+
+
+                            <span class="card-kicker">
+                                HIGHER SECONDARY
+                            </span>
 
 
                             <h3>
@@ -477,14 +705,15 @@
 
                             <p class="education-description">
 
-                                Completed higher secondary education with
-                                an overall score of
+                                Completed higher secondary education
+                                with an overall score of
 
                                 <strong>
                                     93%
                                 </strong>.
 
                             </p>
+
 
                         </div>
 
@@ -504,7 +733,7 @@
         ====================================================== -->
 
         <section
-            class="section"
+            class="section section-light"
             id="skills"
         >
 
@@ -513,18 +742,24 @@
 
                 <div class="section-heading reveal">
 
+
                     <p class="eyebrow">
                         TECHNICAL CAPABILITIES
                     </p>
+
 
                     <h2>
                         Skills
                     </h2>
 
+
                     <p>
-                        Technical and professional skills I am developing
-                        throughout my engineering journey.
+
+                        Technologies and engineering areas I am
+                        learning and applying through projects.
+
                     </p>
+
 
                 </div>
 
@@ -533,49 +768,41 @@
                 <div class="skills-grid">
 
 
-                    <!-- Programming -->
+                    <!-- PROGRAMMING -->
 
                     <article class="skill-card reveal">
+
 
                         <span class="skill-number">
                             01
                         </span>
 
+
                         <h3>
                             Programming
                         </h3>
 
-                        <ul class="skill-list">
-
-                            <li>C</li>
-                            <li>Java</li>
-                            <li>Python</li>
-
-                        </ul>
-
-                    </article>
-
-
-
-                    <!-- Database -->
-
-                    <article class="skill-card reveal">
-
-                        <span class="skill-number">
-                            02
-                        </span>
-
-                        <h3>
-                            Database
-                        </h3>
 
                         <ul class="skill-list">
 
-                            <li>SQL</li>
-                            <li>Database Management</li>
-                            <li>Data Handling</li>
+                            <li>
+                                Java
+                            </li>
+
+                            <li>
+                                Python
+                            </li>
+
+                            <li>
+                                C
+                            </li>
+
+                            <li>
+                                JavaScript
+                            </li>
 
                         </ul>
+
 
                     </article>
 
@@ -585,50 +812,151 @@
 
                     <article class="skill-card reveal">
 
+
                         <span class="skill-number">
-                            03
+                            02
                         </span>
 
+
                         <h3>
-                            AI &amp; Machine Learning
+                            AI & Machine Learning
                         </h3>
+
 
                         <ul class="skill-list">
 
-                            <li>Artificial Intelligence</li>
-                            <li>Machine Learning</li>
-                            <li>AI/ML Model Exploration</li>
+                            <li>
+                                Machine Learning
+                            </li>
+
+                            <li>
+                                Scikit-learn
+                            </li>
+
+                            <li>
+                                Pandas
+                            </li>
+
+                            <li>
+                                NumPy
+                            </li>
 
                         </ul>
+
 
                     </article>
 
 
 
-                    <!-- Professional -->
+                    <!-- WEB DEVELOPMENT -->
 
                     <article class="skill-card reveal">
+
+
+                        <span class="skill-number">
+                            03
+                        </span>
+
+
+                        <h3>
+                            Web Development
+                        </h3>
+
+
+                        <ul class="skill-list">
+
+                            <li>
+                                HTML & CSS
+                            </li>
+
+                            <li>
+                                React.js
+                            </li>
+
+                            <li>
+                                Tailwind CSS
+                            </li>
+
+                            <li>
+                                FastAPI
+                            </li>
+
+                        </ul>
+
+
+                    </article>
+
+
+
+                    <!-- DATABASE / TOOLS -->
+
+                    <article class="skill-card reveal">
+
 
                         <span class="skill-number">
                             04
                         </span>
 
+
                         <h3>
-                            Professional Skills
+                            Database & Tools
                         </h3>
+
 
                         <ul class="skill-list">
 
-                            <li>Team Management</li>
-                            <li>Problem Solving</li>
-                            <li>Technical Collaboration</li>
+                            <li>
+                                SQL
+                            </li>
+
+                            <li>
+                                SQLite
+                            </li>
+
+                            <li>
+                                MongoDB
+                            </li>
+
+                            <li>
+                                Git & GitHub
+                            </li>
 
                         </ul>
+
 
                     </article>
 
 
                 </div>
+
+
+
+                <!-- CURRENTLY LEARNING -->
+
+                <div class="learning-strip reveal">
+
+
+                    <div>
+
+                        <span class="learning-label">
+                            CURRENTLY LEARNING
+                        </span>
+
+
+                        <h3>
+
+                            Java Development · DSA ·
+                            Machine Learning ·
+                            Full-Stack Development
+
+                        </h3>
+
+
+                    </div>
+
+
+                </div>
+
 
             </div>
 
@@ -650,22 +978,25 @@
 
                 <div class="section-heading section-heading-dark reveal">
 
+
                     <p class="eyebrow">
                         SELECTED WORK
                     </p>
 
+
                     <h2>
-                        Projects &amp; Experience
+                        Projects
                     </h2>
+
 
                     <p>
 
-                        A selection of technical work demonstrating my
-                        interest in artificial intelligence, machine
-                        learning, software development, and real-world
-                        problem solving.
+                        Practical work across AI/ML,
+                        software development, and
+                        intelligent systems.
 
                     </p>
+
 
                 </div>
 
@@ -674,148 +1005,364 @@
                 <div class="projects-grid">
 
 
-                    <!-- Project -->
+                    <!-- PROJECT 1 -->
 
                     <article class="project-card reveal">
 
 
-                        <div class="project-header">
+                        <div class="project-visual">
 
-                            <span class="project-type">
-                                CAPSTONE PROJECT
-                            </span>
 
-                            <span class="project-index">
+                            <span>
                                 01
                             </span>
+
+
+                            <strong>
+                                ML · FULL STACK
+                            </strong>
+
 
                         </div>
 
 
 
-                        <h3>
-                            AI-Based Placement Prediction System
-                        </h3>
+                        <div class="project-body">
 
 
+                            <div class="project-header">
 
-                        <p>
-
-                            A complete full-stack Machine Learning web
-                            application designed to help students assess
-                            their placement readiness and improve their
-                            employability.
-
-                        </p>
-
-
-
-                        <h4 class="project-subheading">
-                            Technologies
-                        </h4>
-
-
-                        <ul class="project-technologies">
-
-                            <li>React.js</li>
-                            <li>Tailwind CSS</li>
-                            <li>FastAPI</li>
-                            <li>Python</li>
-                            <li>Scikit-learn</li>
-                            <li>Pandas</li>
-                            <li>NumPy</li>
-                            <li>SQLite</li>
-                            <li>Chart.js</li>
-
-                        </ul>
-
-
-
-                        <h4 class="project-subheading">
-                            Key Features
-                        </h4>
-
-
-                        <ul class="project-features">
-
-                            <li>Placement Prediction</li>
-
-                            <li>
-                                Placement Readiness Score
-                            </li>
-
-                            <li>
-                                Resume Analyzer
-                            </li>
-
-                            <li>
-                                Salary Prediction
-                            </li>
-
-                            <li>
-                                Skill Gap Analysis
-                            </li>
-
-                            <li>
-                                Company Recommendation Engine
-                            </li>
-
-                            <li>
-                                Personalized Learning Roadmap
-                            </li>
-
-                            <li>
-                                Student Dashboard
-                            </li>
-
-                            <li>
-                                Admin Dashboard
-                            </li>
-
-                            <li>
-                                AI Career Guidance Chatbot
-                            </li>
-
-                        </ul>
-
-
-
-                        <!-- Links -->
-
-                        <div class="project-links">
-
-
-                            <a
-                                href="https://github.com/Appala-Manohar/AI-Based-Placement-Prediction"
-                                class="project-link"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-
-                                GitHub
-
-                                <span aria-hidden="true">
-                                    →
+                                <span class="project-type">
+                                    CAPSTONE PROJECT
                                 </span>
 
-                            </a>
+                            </div>
+
+
+                            <h3>
+                                AI-Based Placement Prediction System
+                            </h3>
+
+
+                            <p>
+
+                                A full-stack Machine Learning
+                                application designed to help
+                                students assess placement readiness
+                                and improve employability.
+
+                            </p>
 
 
 
-                            <a
-                                href="https://ai-based-placement-prediction-gz84.vercel.app/"
-                                class="project-link"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
+                            <ul class="project-technologies">
 
-                                Live Demo
+                                <li>
+                                    React.js
+                                </li>
 
-                                <span aria-hidden="true">
-                                    →
+                                <li>
+                                    Tailwind CSS
+                                </li>
+
+                                <li>
+                                    FastAPI
+                                </li>
+
+                                <li>
+                                    Python
+                                </li>
+
+                                <li>
+                                    Scikit-learn
+                                </li>
+
+                                <li>
+                                    SQLite
+                                </li>
+
+                            </ul>
+
+
+
+                            <div class="project-feature-row">
+
+                                <span>
+                                    Placement Prediction
                                 </span>
 
-                            </a>
+                                <span>
+                                    Resume Analyzer
+                                </span>
+
+                                <span>
+                                    Skill Gap Analysis
+                                </span>
+
+                                <span>
+                                    Career Guidance
+                                </span>
+
+                            </div>
+
+
+
+                            <div class="project-links">
+
+
+                                <a
+                                    href="https://github.com/Appala-Manohar/AI-Based-Placement-Prediction"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+
+                                    GitHub →
+
+                                </a>
+
+
+                                <a
+                                    href="https://ai-based-placement-prediction-gz84.vercel.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+
+                                    Live Demo →
+
+                                </a>
+
+
+                            </div>
+
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PROJECT 2 -->
+
+                    <article class="project-card reveal">
+
+
+                        <div class="project-visual">
+
+
+                            <span>
+                                02
+                            </span>
+
+
+                            <strong>
+                                COMPUTER VISION
+                            </strong>
+
+
+                        </div>
+
+
+
+                        <div class="project-body">
+
+
+                            <div class="project-header">
+
+                                <span class="project-type">
+                                    AI / ML PROJECT
+                                </span>
+
+                            </div>
+
+
+                            <h3>
+                                Vision-Based Student Engagement Analysis
+                            </h3>
+
+
+                            <p>
+
+                                A computer-vision based system
+                                designed to analyze facial and
+                                behavioral cues for student attention
+                                and engagement in virtual classrooms.
+
+                            </p>
+
+
+
+                            <ul class="project-technologies">
+
+                                <li>
+                                    Python
+                                </li>
+
+                                <li>
+                                    OpenCV
+                                </li>
+
+                                <li>
+                                    Computer Vision
+                                </li>
+
+                                <li>
+                                    Machine Learning
+                                </li>
+
+                            </ul>
+
+
+
+                            <div class="project-feature-row">
+
+                                <span>
+                                    Attention Monitoring
+                                </span>
+
+                                <span>
+                                    Distraction Detection
+                                </span>
+
+                                <span>
+                                    Drowsiness Detection
+                                </span>
+
+                                <span>
+                                    Teacher Dashboard
+                                </span>
+
+                            </div>
+
+
+
+                            <div class="project-links">
+
+                                <a
+                                    href="#contact"
+                                    class="project-link"
+                                >
+
+                                    Project Details →
+
+                                </a>
+
+                            </div>
+
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PROJECT 3 -->
+
+                    <article class="project-card reveal">
+
+
+                        <div class="project-visual">
+
+
+                            <span>
+                                03
+                            </span>
+
+
+                            <strong>
+                                OS · MACHINE LEARNING
+                            </strong>
+
+
+                        </div>
+
+
+
+                        <div class="project-body">
+
+
+                            <div class="project-header">
+
+                                <span class="project-type">
+                                    ACADEMIC PROJECT
+                                </span>
+
+                            </div>
+
+
+                            <h3>
+                                Smart Resource Allocation System
+                            </h3>
+
+
+                            <p>
+
+                                A Machine Learning-oriented approach
+                                to monitoring system resources and
+                                improving resource allocation in
+                                Operating System environments.
+
+                            </p>
+
+
+
+                            <ul class="project-technologies">
+
+                                <li>
+                                    Python
+                                </li>
+
+                                <li>
+                                    Machine Learning
+                                </li>
+
+                                <li>
+                                    Operating Systems
+                                </li>
+
+                                <li>
+                                    Data Analysis
+                                </li>
+
+                            </ul>
+
+
+
+                            <div class="project-feature-row">
+
+                                <span>
+                                    Resource Monitoring
+                                </span>
+
+                                <span>
+                                    Data Collection
+                                </span>
+
+                                <span>
+                                    ML Allocation
+                                </span>
+
+                                <span>
+                                    Performance Analysis
+                                </span>
+
+                            </div>
+
+
+
+                            <div class="project-links">
+
+                                <a
+                                    href="#contact"
+                                    class="project-link"
+                                >
+
+                                    Project Details →
+
+                                </a>
+
+                            </div>
 
 
                         </div>
@@ -832,11 +1379,11 @@
 
 
         <!-- =====================================================
-             CERTIFICATIONS & ACHIEVEMENTS
+             ACHIEVEMENTS
         ====================================================== -->
 
         <section
-            class="section section-light"
+            class="section"
             id="achievements"
         >
 
@@ -845,135 +1392,164 @@
 
                 <div class="section-heading reveal">
 
+
                     <p class="eyebrow">
                         RECOGNITION
                     </p>
 
+
                     <h2>
-                        Certifications &amp; Achievements
+                        Achievements & Certifications
                     </h2>
+
 
                     <p>
 
-                        Technical events, competitions, certifications,
-                        and achievements from my academic journey.
+                        Competitions, technical events,
+                        and recognition from my
+                        academic journey.
 
                     </p>
+
 
                 </div>
 
 
 
-                <div class="education-list">
+                <div class="recognition-grid">
 
 
-                    <!-- Achievement -->
+                    <!-- ACHIEVEMENT -->
 
-                    <article class="education-card reveal">
+                    <article class="achievement-card reveal">
 
-                        <div class="education-date">
-                            <span>2026</span>
-                        </div>
 
-                        <div class="education-content">
+                        <span class="achievement-number">
+                            01
+                        </span>
 
-                            <h3>
-                                8th Rank — 3SVK National Cloud &amp;
-                                AI Innovation Challenge
-                            </h3>
 
-                            <p class="institution">
-                                3SVK
-                            </p>
+                        <span class="card-kicker">
+                            ACHIEVEMENT · 2026
+                        </span>
 
-                        </div>
+
+                        <h3>
+                            8th Rank
+                        </h3>
+
+
+                        <p>
+
+                            3SVK National Cloud & AI
+                            Innovation Challenge —
+                            Season 2
+
+                        </p>
+
+
+                        <strong>
+                            3SVK
+                        </strong>
+
 
                     </article>
 
 
 
-                    <!-- Certification -->
+                    <!-- CERTIFICATIONS -->
 
-                    <article class="education-card reveal">
-
-                        <div class="education-date">
-                            <span>2026</span>
-                        </div>
-
-                        <div class="education-content">
-
-                            <h3>
-                                Data Sprint 2026
-                            </h3>
-
-                            <p class="institution">
-                                Quiz
-                            </p>
-
-                        </div>
-
-                    </article>
+                    <div class="certifications-list">
 
 
+                        <article class="cert-card reveal">
 
-                    <!-- Certification -->
+                            <span>
+                                2026
+                            </span>
 
-                    <article class="education-card reveal">
+                            <div>
 
-                        <div class="education-date">
-                            <span>2026</span>
-                        </div>
+                                <h3>
+                                    Data Sprint 2026
+                                </h3>
 
-                        <div class="education-content">
+                                <p>
+                                    Quiz
+                                </p>
 
-                            <h3>
-                                HackX Hackathon 2026
-                            </h3>
+                            </div>
 
-                        </div>
-
-                    </article>
+                        </article>
 
 
 
-                    <!-- Certification -->
+                        <article class="cert-card reveal">
 
-                    <article class="education-card reveal">
+                            <span>
+                                2026
+                            </span>
 
-                        <div class="education-date">
-                            <span>2026</span>
-                        </div>
+                            <div>
 
-                        <div class="education-content">
+                                <h3>
+                                    HackX Hackathon 2026
+                                </h3>
 
-                            <h3>
-                                Geeks for Geeks Git-Skill Up
-                            </h3>
+                                <p>
+                                    Hackathon
+                                </p>
 
-                        </div>
+                            </div>
 
-                    </article>
+                        </article>
 
 
 
-                    <!-- Certification -->
+                        <article class="cert-card reveal">
 
-                    <article class="education-card reveal">
+                            <span>
+                                2026
+                            </span>
 
-                        <div class="education-date">
-                            <span>2026</span>
-                        </div>
+                            <div>
 
-                        <div class="education-content">
+                                <h3>
+                                    Geeks for Geeks Git-Skill Up
+                                </h3>
 
-                            <h3>
-                                ClashCode — The Ultimate Coding
-                                Battle Quiz
-                            </h3>
+                                <p>
+                                    Technical Program
+                                </p>
 
-                        </div>
+                            </div>
 
-                    </article>
+                        </article>
+
+
+
+                        <article class="cert-card reveal">
+
+                            <span>
+                                2026
+                            </span>
+
+                            <div>
+
+                                <h3>
+                                    ClashCode — The Ultimate Coding Battle Quiz
+                                </h3>
+
+                                <p>
+                                    Coding Competition
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
 
 
                 </div>
@@ -989,43 +1565,89 @@
         ====================================================== -->
 
         <section
-            class="section"
+            class="section section-light"
             id="contact"
         >
 
             <div class="container contact-grid">
 
 
+                <!-- CONTACT INTRO -->
+
                 <div class="contact-intro reveal">
+
 
                     <p class="eyebrow">
                         GET IN TOUCH
                     </p>
 
+
                     <h2>
-                        Let's connect.
+                        Let's build something useful.
                     </h2>
+
 
                     <p>
 
-                        I am currently open to internship opportunities
-                        and interested in AIML engineering, Java
-                        development, software development, and
-                        technology-driven projects.
+                        I am currently open to internship
+                        opportunities and interested in AIML
+                        engineering, Java development, software
+                        development, and technology-driven projects.
 
                     </p>
+
+
+
+                    <div class="contact-actions">
+
+
+                        <!-- GMAIL BUTTON -->
+
+                        <a
+                            href="https://mail.google.com/mail/?view=cm&fs=1&to=sahithsaipasupula@gmail.com&su=Portfolio%20Contact&body=Hello%20Sahith%20Sai%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you.%0A%0ARegards%2C"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button button-primary"
+                        >
+
+                            Email Me
+
+                        </a>
+
+
+
+                        <!-- LINKEDIN -->
+
+                        <a
+                            href="https://www.linkedin.com/in/sahith-pasupula-332b3133b/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="button button-secondary"
+                        >
+
+                            LinkedIn
+
+                        </a>
+
+
+                    </div>
+
 
                 </div>
 
 
 
+                <!-- CONTACT DETAILS -->
+
                 <div class="contact-details reveal">
 
 
-                    <!-- SAMPLE EMAIL -->
+                    <!-- EMAIL -->
 
                     <a
-                        href="mailto:sahithsai@example.com"
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=sahithsaipasupula@gmail.com&su=Portfolio%20Contact&body=Hello%20Sahith%20Sai%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you.%0A%0ARegards%2C"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         class="contact-item"
                     >
 
@@ -1034,39 +1656,20 @@
                         </span>
 
                         <span>
-                            sahithsaipasupula@gmail.com
+                            sahithsaipasupula@gmail.com →
                         </span>
 
                     </a>
 
 
 
-                    <!-- SAMPLE PHONE -->
-
-                    <a
-                        href="tel:+919876543210"
-                        class="contact-item"
-                    >
-
-                        <span class="contact-label">
-                            PHONE
-                        </span>
-
-                        <span>
-                            +91 8639712707
-                        </span>
-
-                    </a>
-
-
-
-                    <!-- SAMPLE LINKEDIN -->
+                    <!-- LINKEDIN -->
 
                     <a
                         href="https://www.linkedin.com/in/sahith-pasupula-332b3133b/"
-                        class="contact-item"
                         target="_blank"
                         rel="noopener noreferrer"
+                        class="contact-item"
                     >
 
                         <span class="contact-label">
@@ -1074,20 +1677,20 @@
                         </span>
 
                         <span>
-                            LinkedIn Profile →
+                            LINKEDIN →
                         </span>
 
                     </a>
 
 
 
-                    <!-- SAMPLE GITHUB -->
+                    <!-- GITHUB -->
 
                     <a
                         href="https://github.com/sahith8639"
-                        class="contact-item"
                         target="_blank"
                         rel="noopener noreferrer"
+                        class="contact-item"
                     >
 
                         <span class="contact-label">
@@ -1095,7 +1698,7 @@
                         </span>
 
                         <span>
-                            GitHub Profile →
+                            GITHUB →
                         </span>
 
                     </a>
@@ -1120,19 +1723,48 @@
 
         <div class="container footer-content">
 
+
             <p>
 
                 ©
+
                 <span id="currentYear"></span>
+
                 Pasupula Sahith Sai.
+
                 All rights reserved.
 
             </p>
 
 
-            <a href="#home">
-                Back to top ↑
-            </a>
+
+            <div class="footer-links">
+
+
+                <a
+                    href="https://github.com/sahith8639"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+
+
+                <a
+                    href="https://www.linkedin.com/in/sahith-pasupula-332b3133b/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    LinkedIn
+                </a>
+
+
+                <a href="#home">
+                    Back to top ↑
+                </a>
+
+
+            </div>
 
         </div>
 
@@ -1140,9 +1772,12 @@
 
 
 
-    <!-- JavaScript -->
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
 
     <script src="script.js"></script>
+
 
 </body>
 
