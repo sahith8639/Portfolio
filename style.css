@@ -263,24 +263,65 @@ html.dark .site-header {
 
 .logo {
 
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    align-items:
+        flex-start;
+
     margin-right:
         auto;
 
     font-size:
-        0.95rem;
+        1rem;
 
     font-weight:
-        700;
+        800;
 
     letter-spacing:
-        0.08em;
+        -0.03em;
+
+    line-height:
+        0.95;
 
     transition:
         color var(--transition-fast);
 }
 
 
-.logo:hover {
+.logo-first {
+
+    color:
+        var(--color-primary);
+
+    font-size:
+        0.9rem;
+
+    letter-spacing:
+        0.01em;
+}
+
+
+.logo-last {
+
+    color:
+        var(--color-dark);
+
+    font-size:
+        1.18rem;
+
+    letter-spacing:
+        -0.035em;
+
+    transition:
+        color var(--transition-fast);
+}
+
+
+.logo:hover .logo-last {
 
     color:
         var(--color-primary);
