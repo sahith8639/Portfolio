@@ -261,72 +261,44 @@ html.dark .site-header {
 }
 
 
+/* =========================================================
+   LOGO - TWO LINE WORDMARK
+   ========================================================= */
+
 .logo {
-
-    display:
-        flex;
-
-    flex-direction:
-        column;
-
-    align-items:
-        flex-start;
-
-    margin-right:
-        auto;
-
-    font-size:
-        1rem;
-
-    font-weight:
-        800;
-
-    letter-spacing:
-        -0.03em;
-
-    line-height:
-        0.95;
-
-    transition:
-        color var(--transition-fast);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    margin-right: auto;
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 0.95;
+    transition: color var(--transition-fast);
 }
-
 
 .logo-first {
-
-    color:
-        var(--color-primary);
-
-    font-size:
-        0.9rem;
-
-    letter-spacing:
-        0.01em;
+    color: var(--color-primary);
+    font-size: 0.9rem;
+    letter-spacing: 0.01em;
 }
-
 
 .logo-last {
-
-    color:
-        var(--color-dark);
-
-    font-size:
-        1.18rem;
-
-    letter-spacing:
-        -0.035em;
-
-    transition:
-        color var(--transition-fast);
+    color: var(--color-dark);
+    font-size: 1.18rem;
+    letter-spacing: -0.035em;
+    transition: color var(--transition-fast);
 }
 
+html.dark .logo-last {
+    color: #ffffff;
+}
 
 .logo:hover .logo-last {
-
-    color:
-        var(--color-primary);
+    color: var(--color-primary);
 }
-
 
 /* =========================================================
    NAVIGATION
@@ -2607,4 +2579,158 @@ html.dark #projects .section-description {
 html.dark .section-dark {
     background: #0f172a !important;
     color: #ffffff !important;
+}
+
+/* =========================================================
+   PROJECTS SECTION - LIGHT / DARK THEME CORRECTION
+   This block intentionally overrides the original dark-only
+   project colors while preserving all layout and interactions.
+   ========================================================= */
+
+/* LIGHT THEME */
+html:not(.dark) #projects {
+    background: #ffffff !important;
+    color: #111827 !important;
+}
+
+html:not(.dark) #projects .section-heading-dark h2 {
+    color: #111827 !important;
+}
+
+html:not(.dark) #projects .section-heading-dark > p:last-child {
+    color: #64748b !important;
+}
+
+html:not(.dark) #projects .section-heading-dark .eyebrow {
+    color: #1d4ed8 !important;
+}
+
+html:not(.dark) #projects .project-card {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #111827 !important;
+}
+
+html:not(.dark) #projects .project-card:hover {
+    border-color: #1d4ed8 !important;
+}
+
+html:not(.dark) #projects .project-visual {
+    background: linear-gradient(135deg, #f1f5f9, #ffffff) !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+html:not(.dark) #projects .project-visual span {
+    color: #1d4ed8 !important;
+}
+
+html:not(.dark) #projects .project-visual strong {
+    color: #64748b !important;
+}
+
+html:not(.dark) #projects .project-type {
+    color: #0f766e !important;
+}
+
+html:not(.dark) #projects .project-card h3 {
+    color: #111827 !important;
+}
+
+html:not(.dark) #projects .project-body > p {
+    color: #64748b !important;
+}
+
+html:not(.dark) #projects .project-technologies li {
+    color: #475569 !important;
+    border-color: #cbd5e1 !important;
+}
+
+html:not(.dark) #projects .project-feature-row {
+    color: #475569 !important;
+}
+
+html:not(.dark) #projects .project-feature-row span::before {
+    color: #0f766e !important;
+}
+
+html:not(.dark) #projects .project-link {
+    color: #1d4ed8 !important;
+}
+
+html:not(.dark) #projects .project-link:hover {
+    color: #0f766e !important;
+}
+
+/* DARK THEME */
+html.dark #projects {
+    background: #0f172a !important;
+    color: #ffffff !important;
+}
+
+html.dark #projects .section-heading-dark h2 {
+    color: #ffffff !important;
+}
+
+html.dark #projects .section-heading-dark > p:last-child {
+    color: #cbd5e1 !important;
+}
+
+html.dark #projects .section-heading-dark .eyebrow {
+    color: #5eead4 !important;
+}
+
+html.dark #projects .project-card {
+    background: #172033 !important;
+    border: 1px solid #334155 !important;
+    color: #ffffff !important;
+}
+
+html.dark #projects .project-card:hover {
+    border-color: #64748b !important;
+}
+
+html.dark #projects .project-visual {
+    background: linear-gradient(135deg, #1e293b, #172033) !important;
+    border-bottom: 1px solid #334155 !important;
+}
+
+html.dark #projects .project-visual span {
+    color: #5eead4 !important;
+}
+
+html.dark #projects .project-visual strong {
+    color: #94a3b8 !important;
+}
+
+html.dark #projects .project-type {
+    color: #5eead4 !important;
+}
+
+html.dark #projects .project-card h3 {
+    color: #ffffff !important;
+}
+
+html.dark #projects .project-body > p {
+    color: #cbd5e1 !important;
+}
+
+html.dark #projects .project-technologies li {
+    color: #cbd5e1 !important;
+    border-color: #475569 !important;
+}
+
+html.dark #projects .project-feature-row {
+    color: #cbd5e1 !important;
+}
+
+html.dark #projects .project-feature-row span::before {
+    color: #5eead4 !important;
+}
+
+html.dark #projects .project-link {
+    color: #ffffff !important;
+}
+
+html.dark #projects .project-link:hover {
+    color: #5eead4 !important;
 }

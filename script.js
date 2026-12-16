@@ -27,23 +27,17 @@ function closeMobileMenu() {
         return;
     }
 
-
-    navigation.classList.remove(
-        "open"
-    );
-
+    navigation.classList.remove("open");
 
     menuToggle.setAttribute(
         "aria-expanded",
         "false"
     );
 
-
     menuToggle.setAttribute(
         "aria-label",
         "Open navigation menu"
     );
-
 }
 
 
@@ -52,24 +46,17 @@ if (
     navigation
 ) {
 
-
     /* OPEN / CLOSE MENU */
-
     menuToggle.addEventListener(
         "click",
         () => {
-
             const isOpen =
-                navigation.classList.toggle(
-                    "open"
-                );
-
+                navigation.classList.toggle("open");
 
             menuToggle.setAttribute(
                 "aria-expanded",
                 String(isOpen)
             );
-
 
             menuToggle.setAttribute(
                 "aria-label",
@@ -77,51 +64,33 @@ if (
                     ? "Close navigation menu"
                     : "Open navigation menu"
             );
-
         }
     );
 
-
     /* CLOSE MENU AFTER CLICKING LINK */
-
     navigation
         .querySelectorAll("a")
-        .forEach(
-            (link) => {
-
-                link.addEventListener(
-                    "click",
-                    closeMobileMenu
-                );
-
-            }
-        );
-
+        .forEach((link) => {
+            link.addEventListener(
+                "click",
+                closeMobileMenu
+            );
+        });
 
     /* ESCAPE KEY */
-
     document.addEventListener(
         "keydown",
         (event) => {
-
             if (
                 event.key === "Escape" &&
-                navigation.classList.contains(
-                    "open"
-                )
+                navigation.classList.contains("open")
             ) {
-
                 closeMobileMenu();
-
                 menuToggle.focus();
-
             }
-
         }
     );
-
 }
-
 
 
 /* =========================================================
@@ -129,10 +98,7 @@ if (
    ========================================================= */
 
 const revealElements =
-    document.querySelectorAll(
-        ".reveal"
-    );
-
+    document.querySelectorAll(".reveal");
 
 const prefersReducedMotion =
     window.matchMedia(
@@ -144,76 +110,30 @@ if (
     "IntersectionObserver" in window &&
     !prefersReducedMotion
 ) {
-
-
     const revealObserver =
         new IntersectionObserver(
-            (
-                entries,
-                observer
-            ) => {
-
-                entries.forEach(
-                    (entry) => {
-
-                        if (
-                            entry.isIntersecting
-                        ) {
-
-                            entry.target.classList.add(
-                                "visible"
-                            );
-
-
-                            observer.unobserve(
-                                entry.target
-                            );
-
-                        }
-
+            (entries, observer) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        observer.unobserve(entry.target);
                     }
-                );
-
+                });
             },
             {
-
-                threshold:
-                    0.12,
-
-                rootMargin:
-                    "0px 0px -40px 0px"
-
+                threshold: 0.12,
+                rootMargin: "0px 0px -40px 0px"
             }
         );
 
-
-    revealElements.forEach(
-        (element) => {
-
-            revealObserver.observe(
-                element
-            );
-
-        }
-    );
-
-
+    revealElements.forEach((element) => {
+        revealObserver.observe(element);
+    });
+} else {
+    revealElements.forEach((element) => {
+        element.classList.add("visible");
+    });
 }
-else {
-
-
-    revealElements.forEach(
-        (element) => {
-
-            element.classList.add(
-                "visible"
-            );
-
-        }
-    );
-
-}
-
 
 
 /* =========================================================
@@ -221,18 +141,12 @@ else {
    ========================================================= */
 
 const currentYear =
-    document.getElementById(
-        "currentYear"
-    );
-
+    document.getElementById("currentYear");
 
 if (currentYear) {
-
     currentYear.textContent =
         new Date().getFullYear();
-
 }
-
 
 
 /* =========================================================
@@ -242,18 +156,11 @@ if (currentYear) {
 window.addEventListener(
     "resize",
     () => {
-
-        if (
-            window.innerWidth > 700
-        ) {
-
+        if (window.innerWidth > 700) {
             closeMobileMenu();
-
         }
-
     }
 );
-
 
 
 /* =========================================================
@@ -261,43 +168,28 @@ window.addEventListener(
    ========================================================= */
 
 const themeToggle =
-    document.getElementById(
-        "themeToggle"
-    );
-
+    document.getElementById("themeToggle");
 
 const themeIcon =
-    themeToggle?.querySelector(
-        ".theme-icon"
-    );
-
+    themeToggle?.querySelector(".theme-icon");
 
 const savedTheme =
-    localStorage.getItem(
-        "portfolio-theme"
-    );
+    localStorage.getItem("portfolio-theme");
 
 
 function setTheme(theme) {
-
-
-    const isDark =
-        theme === "dark";
-
+    const isDark = theme === "dark";
 
     document.documentElement.classList.toggle(
         "dark",
         isDark
     );
 
-
     if (themeToggle) {
-
         themeToggle.setAttribute(
             "aria-pressed",
             String(isDark)
         );
-
 
         themeToggle.setAttribute(
             "aria-label",
@@ -305,73 +197,45 @@ function setTheme(theme) {
                 ? "Switch to light mode"
                 : "Switch to dark mode"
         );
-
     }
-
 
     if (themeIcon) {
-
         themeIcon.textContent =
-            isDark
-                ? "☀"
-                : "◐";
-
+            isDark ? "☀" : "◐";
     }
-
 }
 
 
 /* LOAD SAVED THEME */
-
-if (
-    savedTheme === "dark"
-) {
-
+if (savedTheme === "dark") {
     setTheme("dark");
-
-}
-else {
-
+} else {
     setTheme("light");
-
 }
 
 
 /* CHANGE THEME */
-
 if (themeToggle) {
-
     themeToggle.addEventListener(
         "click",
         () => {
-
             const isDark =
                 document.documentElement
                     .classList
                     .contains("dark");
 
-
             const nextTheme =
-                isDark
-                    ? "light"
-                    : "dark";
+                isDark ? "light" : "dark";
 
-
-            setTheme(
-                nextTheme
-            );
-
+            setTheme(nextTheme);
 
             localStorage.setItem(
                 "portfolio-theme",
                 nextTheme
             );
-
         }
     );
-
 }
-
 
 
 /* =========================================================
@@ -379,10 +243,7 @@ if (themeToggle) {
    ========================================================= */
 
 const sections =
-    document.querySelectorAll(
-        "main section[id]"
-    );
-
+    document.querySelectorAll("main section[id]");
 
 const navLinks =
     document.querySelectorAll(
@@ -390,76 +251,36 @@ const navLinks =
     );
 
 
-if (
-    "IntersectionObserver" in window
-) {
-
-
+if ("IntersectionObserver" in window) {
     const sectionObserver =
         new IntersectionObserver(
             (entries) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
 
-                entries.forEach(
-                    (entry) => {
+                    navLinks.forEach((link) => {
+                        link.classList.remove("active");
+                    });
 
-                        if (
-                            !entry.isIntersecting
-                        ) {
-
-                            return;
-
-                        }
-
-
-                        navLinks.forEach(
-                            (link) => {
-
-                                link.classList.remove(
-                                    "active"
-                                );
-
-                            }
+                    const activeLink =
+                        document.querySelector(
+                            `.navigation a[href="#${entry.target.id}"]`
                         );
 
-
-                        const activeLink =
-                            document.querySelector(
-                                `.navigation a[href="#${entry.target.id}"]`
-                            );
-
-
-                        if (activeLink) {
-
-                            activeLink.classList.add(
-                                "active"
-                            );
-
-                        }
-
+                    if (activeLink) {
+                        activeLink.classList.add("active");
                     }
-                );
-
+                });
             },
             {
-
-                rootMargin:
-                    "-35% 0px -55% 0px",
-
-                threshold:
-                    0
-
+                rootMargin: "-35% 0px -55% 0px",
+                threshold: 0
             }
         );
 
-
-    sections.forEach(
-        (section) => {
-
-            sectionObserver.observe(
-                section
-            );
-
-        }
-    );
-
+    sections.forEach((section) => {
+        sectionObserver.observe(section);
+    });
 }
